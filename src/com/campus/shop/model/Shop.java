@@ -1,15 +1,18 @@
 package com.campus.shop.model;
 
 public class Shop {
-    String name;
-    Product[] items;
-    int count;
+    private String name;
+    private Product[] items;
+    private int count;
 
     public Shop(String name) {
         this.name = name;
         this.items = new Product[5];
         this.count = 0;
     }
+
+    public String getName() { return name; }
+    public int getCount() { return count; }
 
     public boolean addProduct(Product p) {
         if (count >= items.length) {
